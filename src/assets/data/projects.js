@@ -6,7 +6,7 @@ const projects = [
     tech: ['React Native', 'Expo/Expo Go', 'FastAPI', 'SQLAlchemy', 'PyTorch', 'TorchVision'],
     demoUrl: 'https://uncg-my.sharepoint.com/:v:/r/personal/rrsiu_uncg_edu/Documents/LeafLens%20Final%20Demo.mp4?csf=1&web=1&e=HQgTgA&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D',
     githubUrl: 'https://github.com/cicureton/LeafLens',
-    image: '/src/assets/LeafLens.png',
+    image: '/LeafLens.png',
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ const projects = [
     tech: ['React Vite', 'Node.js', 'PostgreSQL', 'Render.com', 'Neon', 'AniList API', 'Google OAuth'],
     demoUrl: 'https://manga-match.onrender.com',
     githubUrl: 'https://github.com/robsiuuu/manga-match',
-    image: '/src/assets/MangaMatch.png',
+    image: '/MangaMatch.png',
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ const projects = [
     tech: ['React Vite', 'Render.com'],
     demoUrl: 'https://th-laundromat.onrender.com',
     githubUrl: 'https://github.com/robsiuuu/th-laundromat',
-    image: '/src/assets/THLaundromat.png',
+    image: '/THLaundromat.png',
   },
 ];
 
